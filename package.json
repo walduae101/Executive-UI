@@ -1,0 +1,12 @@
+{
+  "name": "executive-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "The look, the dashboard and the agents' skills of one Cloudroom setup, in one file.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test"
+  }
+}

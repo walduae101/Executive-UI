@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-30T00:00:00.000Z",
+  "uiPreferences": {
+    "sidebar.organizationMode": "project",
+    "sidebar.chronologicalSort": "updated",
+    "sidebar.sortDirection": "default",
+    "sidebar.collapseChildThreads": true,
+    "sidebar.footerOrder": [],
+    "sidebar.hiddenFooterItems": [],
+    "sidebar.pluginPanelOrder": [],
+    "sidebar.visiblePluginPanels": null,
+    "sidebar.navigationProvider": "__automatic__",
+    "sidebar.threadListProvider": "__automatic__",
+    "threadNaming.renameSensitivity": 3,
+    "threadPurpose.enabled": true,
+    "threadPurpose.showInSidebar": true,
+    "promptSuggestions.enabled": true,
+    "skillSuggestions.enabled": true,
+    "reviewOffers.enabled": true,
+    "appearance.showSubagentBar": true,
+    "defaults.showUltraEfforts": true
+  },
+  "theme": {
+    "themeId": "default",
+    "faviconColor": "default"
+  },
+  "plugins": [
+    {
+      "id": "executive-center",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "executive-center",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "chat-personas",
+      "enabled": true,
+      "provenance": "direct",
+      "source": "git:https://github.com/walduae101/room-plugin-chat-personas.git@semver:^1.0.0",
+      "settings": {
+        "preset": "codex",
+        "codexAccent": "blue",
+        "density": "spacious",
+        "chatFontSize": 18,
+        "codeFontSize": 16,
+        "sidebarFontSize": 17,
+        "enableFonts": true,
+        "enableLayout": true,
+        "enableAppChrome": true,
+        "enableProviderBrandColors": true,
+        "enableLinks": true,
+        "enableLocalLinks": true,
+        "enablePatchPreview": true,
+        "enableCompactCommands": true,
+        "enableLayoutPolish": true,
+        "enableImagePreview": true,
+        "enableVideoPreview": true,
+        "enableTables": true,
+        "enableInteractions": true,
+        "ponytailMode": "full",
+        "promptEnhancerMode": "auto",
+        "promptEnhancerStyle": "detailed",
+        "enablePromptEnhancer": true,
+        "promptEnhancerAutoReview": true,
+        "hideSidebarUsageOutsidePopover": true,
+        "followupsMode": "auto",
+        "followupsSendMode": "instant-send",
+        "followupsCount": 5,
+        "followupsHideDetails": true,
+        "followupsAlwaysExpand": true,
+        "followupsDirectSend": true,
+        "soundPack": "studio",
+        "soundScope": "always",
+        "soundVolume": 100,
+        "soundDoneSample": 9,
+        "soundAttentionSample": 6,
+        "soundErrorSample": 3,
+        "silenceSystemNotifications": true,
+        "soundOnDone": true,
+        "soundOnAttention": true,
+        "soundOnError": true,
+        "autoCheckUpdates": true
+      }
+    },
+    {
+      "id": "homepage",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "homepage",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "showChatCounts": true,
+        "showUnusedProjects": true,
+        "includePersonalProject": true,
+        "loadProjectIcons": true,
+        "showWorkspaceStatus": true,
+        "workspaceRefresh": "Manual",
+        "compactCards": false,
+        "compactColumns": "3 columns"
+      }
+    },
+    {
+      "id": "project-palette",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "project-palette",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "showColorDot": true,
+        "colorProjectTitle": true,
+        "colorThreadIcons": true,
+        "defaultMode": "auto-unused",
+        "projectSeparator": "spacing",
+        "showThreadHeaderDot": true
+      }
+    },
+    {
+      "id": "project-autosort",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "project-autosort",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "enabled": true,
+        "mode": "running-first",
+        "lockedTopProjects": "",
+        "debounceMs": 1500,
+        "demoteCooldownSec": 90,
+        "yieldOnManualDrag": true
+      }
+    },
+    {
+      "id": "acp-profile-icons",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "acp-profile-icons",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "retitle",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "retitle",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "autoRename": "After the first reply",
+        "renameEveryMessages": 0,
+        "emoji": true,
+        "providerId": "",
+        "model": "",
+        "timeoutSeconds": 90
+      }
+    },
+    {
+      "id": "bb-recap",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "bb-recap",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "multi-repo-git",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "multi-repo-git",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "chatsPerPage": 5
+      }
+    },
+    {
+      "id": "github",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "github",
+      "catalogMarketplaceName": "room-official",
+      "settings": {
+        "extraRepos": "",
+        "defaultProject": ""
+      }
+    },
+    {
+      "id": "at-plugin",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "at-plugin",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "forage",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "forage",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "provider": "auto",
+        "searxngUrl": "",
+        "maxChars": 30000,
+        "timeoutMs": 20000,
+        "concurrency": 4,
+        "allowPrivateNetwork": false,
+        "userAgent": ""
+      }
+    },
+    {
+      "id": "self-monitoring",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "self-monitoring",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "aspiration": true,
+        "coverage": true,
+        "epistemic": true,
+        "executive": true,
+        "handoff": true,
+        "hygiene": true,
+        "integrity": true,
+        "persistence": true,
+        "progress": true,
+        "termination": true,
+        "ownHooks": false,
+        "skipProjects": ""
+      }
+    },
+    {
+      "id": "ask-user-question",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "workflows",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "maxActiveRuns": 4,
+        "maxConcurrentAgents": 8,
+        "maxAgentCalls": 100,
+        "totalRunTimeoutMs": 86400000,
+        "retentionDays": 7,
+        "maxNotificationBytes": 16384
+      }
+    }
+  ],
+  "skills": {
+    "registryIds": [
+      "emilkowalski/skills/animate-expo",
+      "emilkowalski/skills/animation-vocabulary",
+      "emilkowalski/skills/ask-emil",
+      "emilkowalski/skills/ask-sonner",
+      "emilkowalski/skills/break-ui",
+      "emilkowalski/skills/choreograph",
+      "emilkowalski/skills/emil-design-eng",
+      "emilkowalski/skills/fix-layout-shift",
+      "emilkowalski/skills/gestures",
+      "emilkowalski/skills/improve-animations",
+      "emilkowalski/skills/learn-taste",
+      "emilkowalski/skills/mobile-native",
+      "emilkowalski/skills/pick-ui-library",
+      "emilkowalski/skills/prototype",
+      "emilkowalski/skills/write-swift",
+      "pbakaus/impeccable/impeccable",
+      "nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+      "blader/humanizer/humanizer",
+      "vercel-labs/skills/find-skills",
+      "davidondrej/skills/designs",
+      "davidondrej/skills/gemini-review",
+      "davidondrej/skills/gpt-review",
+      "davidondrej/skills/rename",
+      "davidondrej/skills/state"
+    ]
+  }
+}

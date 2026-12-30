@@ -1,0 +1,241 @@
+{
+  "smartHarnessPolicy": {
+    "autoModelPlanMode": "strict_allowlist",
+    "autoModelPlan": [
+      {
+        "providerId": "codex",
+        "model": "gpt-6.3-astra",
+        "displayName": "GPT-6.3-Astra",
+        "reasoningEffort": "ultra",
+        "enabled": true
+      },
+      {
+        "providerId": "claude-code",
+        "model": "claude-opus-5-6",
+        "displayName": "Opus 5.6",
+        "reasoningEffort": "ultracode",
+        "enabled": true
+      },
+      {
+        "providerId": "claude-code",
+        "model": "claude-fable-5-2",
+        "displayName": "Fable 5.2",
+        "reasoningEffort": "ultracode",
+        "enabled": true
+      },
+      {
+        "providerId": "acp-antigravity",
+        "model": "gemini-4-neon",
+        "displayName": "Gemini Neon",
+        "reasoningEffort": "xhigh",
+        "enabled": true
+      },
+      {
+        "providerId": "claude-code",
+        "model": "claude-fable-5-1",
+        "displayName": "Fable 5.1",
+        "reasoningEffort": "ultracode",
+        "enabled": true
+      },
+      {
+        "providerId": "codex",
+        "model": "gpt-6.2-astra",
+        "displayName": "GPT-6.2-Astra",
+        "reasoningEffort": "ultra",
+        "enabled": true
+      },
+      {
+        "providerId": "claude-code",
+        "model": "claude-opus-5-5[1m]",
+        "displayName": "Opus 5.5 (1M)",
+        "reasoningEffort": "ultracode",
+        "enabled": true
+      },
+      {
+        "providerId": "acp-antigravity",
+        "model": "claude-opus-5-5",
+        "displayName": "Claude Opus 5.5",
+        "reasoningEffort": "high",
+        "enabled": true
+      },
+      {
+        "providerId": "acp-antigravity",
+        "model": "gemini-4-carbon",
+        "displayName": "Gemini Carbon",
+        "reasoningEffort": "high",
+        "enabled": true
+      },
+      {
+        "providerId": "codex",
+        "model": "gpt-6.2-sol",
+        "displayName": "GPT-6.2-Sol",
+        "reasoningEffort": "ultra",
+        "enabled": true
+      },
+      {
+        "providerId": "claude-code",
+        "model": "claude-sonnet-5-6",
+        "displayName": "Sonnet 5.6",
+        "reasoningEffort": "max",
+        "enabled": true
+      },
+      {
+        "providerId": "acp-antigravity",
+        "model": "claude-sonnet-5-5",
+        "displayName": "Claude Sonnet 5.5",
+        "reasoningEffort": "high",
+        "enabled": true
+      },
+      {
+        "providerId": "acp-antigravity",
+        "model": "gemini-4-hydrogen",
+        "displayName": "Gemini Hydrogen",
+        "reasoningEffort": "xhigh",
+        "enabled": true
+      }
+    ],
+    "modelOrder": "strongest",
+    "ownOrder": [
+      "codex::gpt-6.3-astra",
+      "claude-code::claude-opus-5-6",
+      "claude-code::claude-fable-5-2",
+      "acp-antigravity::gemini-4-neon",
+      "claude-code::claude-fable-5-1",
+      "codex::gpt-6.2-astra",
+      "acp-antigravity::gemini-4-carbon",
+      "claude-code::claude-opus-5-5[1m]",
+      "acp-antigravity::claude-opus-5-5",
+      "codex::gpt-6.2-sol",
+      "claude-code::claude-sonnet-5-6",
+      "acp-antigravity::claude-sonnet-5-5",
+      "acp-antigravity::gemini-4-hydrogen"
+    ],
+    "allowSmartRerankWithinPlan": true,
+    "autoUpgradeOnStruggle": true,
+    "autoDegradeSimpleTasks": true
+  },
+  "globalSeats": [
+    {
+      "id": "seat_gm",
+      "modelMode": "custom",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "ultra"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    },
+    {
+      "id": "seat_architect",
+      "modelMode": "auto",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "medium"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "gemini-4-neon",
+          "reasoningLevel": "high"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "claude-opus-5-5",
+          "reasoningLevel": "high"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    },
+    {
+      "id": "seat_builder",
+      "modelMode": "auto",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "medium"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "gemini-4-neon",
+          "reasoningLevel": "high"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "claude-opus-5-5",
+          "reasoningLevel": "high"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    },
+    {
+      "id": "seat_qa",
+      "modelMode": "auto",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "medium"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "gemini-4-neon",
+          "reasoningLevel": "high"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "claude-opus-5-5",
+          "reasoningLevel": "high"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    },
+    {
+      "id": "seat_reviewer",
+      "modelMode": "auto",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "medium"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "gemini-4-neon",
+          "reasoningLevel": "high"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "claude-opus-5-5",
+          "reasoningLevel": "high"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    },
+    {
+      "id": "seat_researcher",
+      "modelMode": "auto",
+      "modelPool": [
+        {
+          "providerId": "codex",
+          "model": "gpt-6.3-astra",
+          "reasoningLevel": "medium"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "gemini-4-neon",
+          "reasoningLevel": "high"
+        },
+        {
+          "providerId": "acp-antigravity",
+          "model": "claude-opus-5-5",
+          "reasoningLevel": "high"
+        }
+      ],
+      "poolStrategy": "priority_fallback"
+    }
+  ]
+}
