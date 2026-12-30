@@ -1,5 +1,11 @@
 # Changes
 
+## 1.1.0 (30 December 2026)
+
+- Executive UI is now also a plugin in the Cloudroom store. One page applies the setup, shows what has arrived and can bring back what you had. In the desktop app Cloudroom asks for your approval first.
+- The readme now tells what the setup also does: half of the processor for agents on Windows, the settings file of the Ponytail tool, and which agents self-monitoring reaches.
+- The setup files are the same as in 1.0.0.
+
 ## 1.0.0 (30 December 2026)
 
 First version. It follows `cloudroom-exact-setup`, which installed the old Command Center.

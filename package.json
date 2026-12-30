@@ -1,12 +1,79 @@
 {
-  "name": "executive-ui",
-  "version": "1.0.0",
-  "private": true,
+  "name": "room-plugin-executive-ui",
+  "version": "1.1.0",
   "type": "module",
   "license": "MIT",
-  "description": "The look, the dashboard and the agents' skills of one Cloudroom setup, in one file.",
+  "author": "walduae101",
+  "homepage": "https://github.com/walduae101/Executive-UI#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/walduae101/Executive-UI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/walduae101/Executive-UI/issues"
+  },
+  "description": "One press gives your Cloudroom a finished look, a project dashboard and 24 skills for the agents. A second press brings back what you had.",
+  "keywords": [
+    "cloudroom",
+    "cloudroom-plugin",
+    "setup",
+    "look",
+    "dashboard",
+    "skills",
+    "arabic",
+    "rtl"
+  ],
+  "engines": {
+    "room": ">=221.0",
+    "roomPluginSdk": ">=0.6.65"
+  },
+  "room": {
+    "name": "Executive UI",
+    "description": "One press gives your Cloudroom a finished look, a project dashboard and 24 skills for the agents. A second press brings back what you had.",
+    "branding": {
+      "icon": "./assets/icon.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "roomMarketplace": {
+    "category": "interface"
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@cloudroom-dev/plugin-sdk": "0.6.65",
+    "@testing-library/react": "^16.3.0",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^12.0.0",
+    "cron-parser": "^5.5.0",
+    "hono": "^4.13.28",
+    "jsdom": "^29.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.1"
+  },
   "scripts": {
-    "build": "node tools/build.mjs",
-    "test": "node --test"
-  }
+    "build": "node tools/build.mjs && room-cli plugin build",
+    "test": "node --test tests/setup.test.mjs && vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "server.ts",
+    "app.tsx",
+    "src",
+    "assets",
+    "executive-ui.json",
+    "dist",
+    "!dist/*.map",
+    "tsconfig.json",
+    "PLUGIN_OVERVIEW.md",
+    "CHANGELOG.md",
+    "README.ar.md"
+  ]
 }
