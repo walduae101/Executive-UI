@@ -1,6 +1,6 @@
 {
   "name": "room-plugin-executive-ui",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "license": "MIT",
   "author": "walduae101",
@@ -37,7 +37,7 @@
     "app": "./app.tsx"
   },
   "roomMarketplace": {
-    "category": "interface"
+    "category": "themes-and-appearance"
   },
   "dependencies": {
     "zod": "^4.6.5"

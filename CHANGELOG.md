@@ -1,5 +1,9 @@
 # Changes
 
+## 1.1.1 (30 December 2026)
+
+- The store lists Executive UI under Themes & Appearance. Nothing else changed.
+
 ## 1.1.0 (30 December 2026)
 
 - Executive UI is now also a plugin in the Cloudroom store. One page applies the setup, shows what has arrived and can bring back what you had. In the desktop app Cloudroom asks for your approval first.
